@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Toolkit</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+  <div class="logo">AI</div>
+  <span class="header-title">AI Toolkit</span>
+  <span class="header-badge">6 Modes</span>
+</div>
+
+<div class="app-body">
+  <div class="sidebar">
+    <div class="sidebar-label">Modes</div>
+    <button class="mode-btn active" data-mode="explain" onclick="setMode('explain')">
+      <div class="mode-icon">🧠</div> Explain Concept
+    </button>
+    <button class="mode-btn" data-mode="eli5" onclick="setMode('eli5')">
+      <div class="mode-icon">🧸</div> ELI5
+    </button>
+    <button class="mode-btn" data-mode="summarize" onclick="setMode('summarize')">
+      <div class="mode-icon">📄</div> Summarize
+    </button>
+    <button class="mode-btn" data-mode="bullets" onclick="setMode('bullets')">
+      <div class="mode-icon">📋</div> Bullet Points
+    </button>
+    <button class="mode-btn" data-mode="quiz" onclick="setMode('quiz')">
+      <div class="mode-icon">❓</div> Quiz Generator
+    </button>
+    <button class="mode-btn" data-mode="flashcards" onclick="setMode('flashcards')">
+      <div class="mode-icon">🃏</div> Flashcards
+    </button>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-label">History</div>
+    <div id="history-list"></div>
+  </div>
+
+  <div class="main">
+    <div class="mode-header">
+      <div class="mode-title" id="mode-title">🧠 Explain Concept</div>
+      <div class="mode-desc" id="mode-desc">Get a clear, thorough explanation of any topic or concept.</div>
+    </div>
+
+    <div class="chat-area" id="chat-area"></div>
+
+    <div class="input-bar">
+      <div class="input-wrap">
+        <textarea class="input-box" id="input" placeholder="Type something…" rows="1"></textarea>
+        <button class="clear-btn" onclick="clearChat()">Clear</button>
+        <button class="send-btn" id="send-btn" onclick="sendMessage()">&#10148;</button>
+      </div>
+      <div class="input-hint"><kbd>Enter</kbd> to send &nbsp;·&nbsp; <kbd>Shift+Enter</kbd> for new line</div>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
