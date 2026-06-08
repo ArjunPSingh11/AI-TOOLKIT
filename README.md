@@ -298,34 +298,10 @@ This prevents accidental exposure of private API credentials.
 
 ---
 
-## 📸 Screenshots
 
-### Home Screen
-(Add Screenshot Here)
 
-### Explain Concept Mode
-(Add Screenshot Here)
 
-### Quiz Generator Mode
-(Add Screenshot Here)
 
-### Flashcard Creator Mode
-(Add Screenshot Here)
-
----
-
-## 🎥 Demo Video
-
-The demonstration video showcases:
-
-- Project Overview
-- All AI Modes
-- API Integration
-- User Interaction
-- Generated Responses
-- Features and Functionality
-
----
 
 ## 👨‍💻 Author
 
@@ -333,7 +309,7 @@ The demonstration video showcases:
 
 B.Tech Computer Science Engineering
 
-Manipal Institute of Technology
+Manipal Institute of Technology, Manipal
 
 ---
 
